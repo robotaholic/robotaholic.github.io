@@ -14,7 +14,7 @@ When developing mobile robots, safety and cost are critical, especially in the e
 
 In this article, we'll explore the modeling and simulation of a vehicle using Ackermann steering geometry, a steering mechanism widely used in conventional vehicles. Simulating this steering configuration is needed to ensure realistic movement and precise maneuvering. This project was developed using the Gazebo Harmonic simulator and the ROS 2 Jazzy Jalisco robotics framework, providing a flexible environment for testing and development.
 
-The source code used in this project is available on [GitHub](https://github.com/workabotic/gazebo_ackermann_steering_vehicle). Feel free to explore it, use it in your own projects, or contribute to its development.
+The source code used in this project is available on [GitHub](https://github.com/robotaholic/gazebo_ackermann_steering_vehicle). Feel free to explore it, use it in your own projects, or contribute to its development.
 
 ### Ackermann Steering Geometry
 

@@ -16,7 +16,7 @@ Another important topic in the field of robotics is artificial intelligence. Neu
 
 Building from these ideas, the project presented in this article simulates a self-driving vehicle controlled by a CNN to follow lanes using images from an embedded camera. The simulation was made with Gazebo, a popular robotics simulator, with ROS 2 serving as the robotics framework. 
 
-The complete project source code, including all files and implementation, is available in the [project’s repository](https://github.com/workabotic/gazebo_autonomous_driving). You are free to clone it, suggest improvements, contribute, or use it in any way you find useful.
+The complete project source code, including all files and implementation, is available in the [project’s repository](https://github.com/robotaholic/gazebo_autonomous_driving). You are free to clone it, suggest improvements, contribute, or use it in any way you find useful.
 
 
 ## Requirements
@@ -47,12 +47,12 @@ Then, a [ROS 2 workspace](https://docs.ros.org/en/jazzy/Tutorials/Beginner-Clien
 mkdir -p ~/workspace/src
 ```
 
-Another required package was [gazebo_ackermann_steering_vehicle](https://github.com/workabotic/gazebo_ackermann_steering_vehicle), which was used to provide the vehicle simulation for this project. This package had been developed in a previous project, and its documentation could be found on the [Ackermann Steering Vehicle Simulation]({{ site.url }}{{ site.baseurl }}/2025/ackermann-steering-vehicle-simulation/) page. To add the required package to the project, the repository was cloned directly into the workspace, following the commands shown below:
+Another required package was [gazebo_ackermann_steering_vehicle](https://github.com/robotaholic/gazebo_ackermann_steering_vehicle), which was used to provide the vehicle simulation for this project. This package had been developed in a previous project, and its documentation could be found on the [Ackermann Steering Vehicle Simulation]({{ site.url }}{{ site.baseurl }}/2025/ackermann-steering-vehicle-simulation/) page. To add the required package to the project, the repository was cloned directly into the workspace, following the commands shown below:
 
 ```bash
 cd ~/workspace/src
 
-git clone git@github.com:workabotic/gazebo_ackermann_steering_vehicle.git
+git clone git@github.com:robotaholic/gazebo_ackermann_steering_vehicle.git
 ```
 
 At this stage, it was necessary to install the Python dependencies required by the project. To achieve this, a Python virtual environment named `.venv` was created and activated. Unlike a fully isolated virtual environment, this environment was configured to allow access to system-wide Python packages, enabling proper integration with the ROS 2 Python ecosystem. This approach was required because some ROS 2 dependencies, such as `cv_bridge` and **OpenCV**, are provided by the system and must be accessible at runtime alongside the Python packages installed within the virtual environment. The virtual environment was created and activated using the commands shown below:
@@ -415,7 +415,7 @@ colcon build
 
 ### Dataset Collection
 
-For the dataset creation, after the `gazebo_racing_tracks` package had been set up, the `gazebo_ackermann_steering_vehicle` package was also required. As mentioned before, this package is available on the [project’s repository](https://github.com/workabotic/gazebo_ackermann_steering_vehicle) page and could be cloned directly into the workspace folder. Alternatively, it is possible to look at the [documentation](https://workabotic.com/2025/ackermann-steering-vehicle-simulation/) and follow it to develop a custom vehicle model instead.
+For the dataset creation, after the `gazebo_racing_tracks` package had been set up, the `gazebo_ackermann_steering_vehicle` package was also required. As mentioned before, this package is available on the [project’s repository](https://github.com/robotaholic/gazebo_ackermann_steering_vehicle) page and could be cloned directly into the workspace folder. Alternatively, it is possible to look at the [documentation](https://robotaholic.com/2025/ackermann-steering-vehicle-simulation/) and follow it to develop a custom vehicle model instead.
 
 Anyway, after these dependencies were in place, it was time to create a new package responsible for handling data collection and managing the neural network related tasks, such as training and inference. This package was named `autopilot_neural_network`, as it brought all these functions together. The entire package, including its nodes and useful scripts, was developed in **Python**. From that point onward, this package was used and updated continuously until the end of this project.
 
@@ -979,7 +979,7 @@ setup(
     install_requires=['setuptools'],
     zip_safe=True,
     maintainer='Lucas Mazzetto',
-    maintainer_email='workabotic@gmail.com',
+    maintainer_email='lucas@robotaholic.com',
     description='An end-to-end deep learning pipeline for autonomous driving in ROS 2.',
     license='MIT',
     entry_points={
@@ -2194,7 +2194,7 @@ setup(
     install_requires=['setuptools'],
     zip_safe=True,
     maintainer='Lucas Mazzetto',
-    maintainer_email='workabotic@gmail.com',
+    maintainer_email='lucas@robotaholic.com',
     description='An end-to-end deep learning pipeline for autonomous driving in ROS 2.',
     license='MIT',
     entry_points={

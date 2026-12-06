@@ -16,7 +16,7 @@ The key component used to achieve this goal is the TRIAC. This electronic compon
 
 For example, when considering a light bulb as the load, it is possible to allow only a portion of the current to flow to it, thus regulating the light brightness. To control the brightness as desired, it is necessary to trigger the TRIAC gate at the appropriate time. If the gate is triggered too early, full power will be supplied to the light bulb, causing it to glow very brightly. On the other hand, if the gate is triggered too late, the light will be very dim or may even go out. It is important to note that this dimmer design is specifically intended for use with incandescent light bulbs and may not perform well with LED lights due to inherent differences in their construction.
 
-For this project, an oscilloscope was used to analyze signal waveforms during development, allowing verification of timing, voltage levels, and overall behavior, which supported debugging and software refinement. The complete project source code is available on [GitHub](https://github.com/workabotic/smart_dimmer_controlled_by_mobile_app) and can be cloned, reviewed, modified, or reused, with contributions and suggestions for improvement welcome.
+For this project, an oscilloscope was used to analyze signal waveforms during development, allowing verification of timing, voltage levels, and overall behavior, which supported debugging and software refinement. The complete project source code is available on [GitHub](https://github.com/robotaholic/smart_dimmer_controlled_by_mobile_app) and can be cloned, reviewed, modified, or reused, with contributions and suggestions for improvement welcome.
 
 ## Materials
 
